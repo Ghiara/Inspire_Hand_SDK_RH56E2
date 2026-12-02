@@ -16,7 +16,7 @@ Inspire RH56E2 灵巧手 Python SDK，支持左右手 MuJoCo 仿真与 Modbus TC
 
 ## 安装
 
-推荐 Python 3.10，以下命令在 SDK 仓库根目录执行：
+- 推荐 Python 3.10，以下命令在 SDK 仓库根目录执行：
 
 ```bash
 git clone https://github.com/Ghiara/Inspire_Hand_SDK_RH56E2.git
@@ -31,11 +31,11 @@ python -m pip install -r requirements.txt
 每次新开终端后激活环境并设置上述两个环境变量，避免其他 Python 或 ROS 环境的包干扰。
 模型与网格已随仓库提供。图形窗口需要桌面显示环境；无窗口仿真可使用 `--headless`。
 
-真机连接方案：
+- 真机连接方案：
 
-1. 拔除灵巧手所有连接，灵巧手需先上电
+1. 确保灵巧手所有连接已拔除，然后灵巧手需先连接供电口上电
 2. 上电之后再连接灵巧手和边侧机网线
-3. 边侧机此时应识别到有线设置，在有线设置中应更改至如下（以Ubuntu OS为例）,未指明的setting无需填写：
+3. 边侧机此时应识别到有线设置，在有线设置中应更改至如下（以Ubuntu OS，默认端口IP为例）,未指明的setting无需填写：
 
 ```bash
 IPv4:
